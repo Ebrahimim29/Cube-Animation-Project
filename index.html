@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="/assets/style.css">
+    <title>Cube Animation Project</title>
+</head>
+
+<body>
+    <div class="container">
+        <h1>مکعب سه بعدی متحرک</h1>
+
+        <div class="scene">
+            <div class="cube">
+                <div class="cube-face front">جلو</div>
+                <div class="cube-face back">عقب</div>
+                <div class="cube-face right">راست</div>
+                <div class="cube-face left">چپ</div>
+                <div class="cube-face top">بالا</div>
+                <div class="cube-face bottom">پایین</div>
+            </div>
+        </div>
+
+        <div class="controls">
+            <button onclick="changeAnimation('rotateX', 10)">چرخش افقی</button>
+            <button onclick="changeAnimation('rotateY', 10)">چرخش عمودی</button>
+            <button onclick="changeAnimation('rotate', 15)">چرخش کامل</button>
+        </div>
+    </div>
+
+
+    <script src="/assets/Script.js"></script>
+</body>
+
+</html>
